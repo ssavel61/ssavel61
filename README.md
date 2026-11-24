@@ -1,23 +1,26 @@
 # Santosh Savel
 
-I put AI to work in real life, build in public, and write down what breaks.
+I lead AI and digital experience for a large, heavily regulated healthcare business, taking AI agents from strategy to production. On my own time I build working AI systems, so I stay close to what it takes to ship them.
 
-## What I'm building
+I build with AI coding agents. I design the system, write the specifications and the evaluations, and review what ships; the agents write the code.
 
-- **[Portable Second Brain](https://github.com/ssavel61/portable-second-brain)**: a file-based second brain for shared rules, project context, and memory across AI tools like Claude Code and Codex. Experimental, MIT licensed.
-- **[Neura](https://github.com/ssavel61/edition-custom/tree/main/chat-agent)**: the RAG chat agent on mindovermoney.ai. Cloudflare Workers, Vectorize, Workers AI embeddings, and Claude Haiku 4.5, answering reader questions from the newsletter archive with linked sources.
+## Projects
 
-## Where I share it
+- **[Neura](https://github.com/ssavel61/edition-custom/tree/main/chat-agent)**: a question-answering assistant, live on [mindovermoney.ai](https://www.mindovermoney.ai/). It answers reader questions from the newsletter archive and links its sources. Its [evaluation](https://github.com/ssavel61/edition-custom/blob/main/chat-agent/EVALS.md) went from 4 of 9 to 9 of 9 once I traced each failure to its cause. Cloudflare Workers, Vectorize, Claude.
+- **[Portable Second Brain](https://github.com/ssavel61/portable-second-brain)**: a file-based way to share rules, project context and memory across AI tools such as Claude Code and Codex. Experimental, MIT licensed.
+
+## How I work
+
+- Receipts before claims. A feature works when a test or an evaluation says so.
+- Prompts and skills are production code, so I version, review and test them.
+- A human approves before anything ships.
+- Local-first and low cost by default.
+
+## Where I write and talk
 
 - **[Neural Gains Weekly](https://www.mindovermoney.ai/start-here/)**: my newsletter on practical AI for professionals.
-- **[Explore AI Out Loud](https://www.mindovermoney.ai/podcast/)**: the podcast I co-host, where two professionals work through AI out loud. Listen on [Spotify](https://open.spotify.com/show/0348nx4ylmWesSj02ECRjY), [Apple Podcasts](https://podcasts.apple.com/us/podcast/explore-ai-out-loud/id6812370441), or [YouTube](https://www.youtube.com/@exploreAIoutloud).
-
-## How I build
-
-- Receipts before claims. A feature works when a test or eval says so.
-- Prompts and skills are production code, so I version, review, and test them.
-- Local-first and low cost by default.
+- **[Explore AI Out Loud](https://www.youtube.com/@exploreAIoutloud)**: the podcast I co-host, where two professionals work through AI out loud. Also on [Spotify](https://open.spotify.com/show/0348nx4ylmWesSj02ECRjY) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/explore-ai-out-loud/id6812370441).
 
 ## Elsewhere
 
-[X @SantoshSavel](https://x.com/SantoshSavel) · [mindovermoney.ai](https://www.mindovermoney.ai/start-here/)
+[LinkedIn](https://www.linkedin.com/in/ssavel) · [X @SantoshSavel](https://x.com/SantoshSavel) · [mindovermoney.ai](https://www.mindovermoney.ai/)
