@@ -7,6 +7,7 @@ I build with AI coding agents. I design the system, write the specifications and
 ## Projects
 
 - **[Neura](https://github.com/ssavel61/edition-custom/tree/main/chat-agent)**: a question-answering assistant, live on [mindovermoney.ai](https://www.mindovermoney.ai/). It answers reader questions from the newsletter archive and links its sources. Its [evaluation](https://github.com/ssavel61/edition-custom/blob/main/chat-agent/EVALS.md) went from 4 of 9 to 9 of 9 once I traced each failure to its cause. Cloudflare Workers, Vectorize, Claude.
+- **[Explore AI Out Loud Studio](https://github.com/ssavel61/eaol-studio)**: the production studio behind the podcast. It takes a raw two-camera recording to a reviewed episode and social clips on your own machine, with an approval step between stages. 109 tests run on generated media. Node.js, ffmpeg, whisper.cpp.
 - **[Portable Second Brain](https://github.com/ssavel61/portable-second-brain)**: a file-based way to share rules, project context and memory across AI tools such as Claude Code and Codex. Experimental, MIT licensed.
 
 ## How I work
