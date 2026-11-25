@@ -1,6 +1,6 @@
 # Santosh Savel
 
-I lead AI and digital experience for a large, heavily regulated healthcare business, taking AI agents from strategy to production. On my own time I build working AI systems, so I stay close to what it takes to ship them.
+I lead digital and self-service transformation for a large, heavily regulated healthcare business. My team deploys AI agents to improve those experiences, from strategy to production. On my own time I build working AI systems, so I stay close to what it takes to ship them.
 
 I build with AI coding agents. I design the system, write the specifications and the evaluations, and review what ships; the agents write the code.
 
