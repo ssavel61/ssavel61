@@ -1,6 +1,7 @@
 # Santosh Savel
 
 Customer experience and AI transformation executive. Building working AI tools on my own time.
+
 I build with AI coding agents. I design the system, write the specifications and the evaluations, and review what ships; the agents write the code.
 
 ## Projects
